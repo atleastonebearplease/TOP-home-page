@@ -1,8 +1,46 @@
 Header: 
     ☐ Header image
-        ✔ The image can be a background image and the div can have text for the name @done(26-08-01 11:54)
         ☐ Use some auto software to make smaller version of both images
         ☐ Use the picture tag to provide different sizes
-    ☐ Add the fonts for the headline
-    ☐ Increased the size of the words such that they take up two lines
+        ☐ Add a shadow for the image
+    ☐ Create social links
+Main:
+    ☐ Main title "My Work"
     
+    Project Cards:
+        ☐ Make card div
+            ☐ Needs shadow after content comes together
+        ☐ Screenshot section
+            ☐ Placeholder title
+        ☐ Project description section
+            ☐ Project name + links
+            ☐ Description
+Footer:
+    ☐ Title: "Contact Me"
+    ☐ Short description
+    ☐ Address
+    ☐ Phone number
+    ☐ email
+    ☐ Large social icons group
+    ☐ Final picture
+
+Making Responsive:
+    Header:
+        ☐ Prevent text from archiving
+        This will need to be in it's own section. Once it moves up to tablet, the picture will move and the text will be around it
+        We'll have to add a shadow and make the text wrap around the image. I think this can be accomplished with grid somewhere
+
+        In the main site verswion, image and text are to the left of the About Me text, socials in bottom left still
+
+    Main: 
+        ☐ Make a 2 wide grid for project cards for tablet
+        ☐ Make a 3 wide grid for project cards for PC
+
+    Footer: 
+        We can group the contact info and the picture separately. Then, when we move up, make grids
+        ☐ Picture moves to right, contact info to left.
+
+Archive:
+  ✔ The image can be a background image and the div can have text for the name @done(26-08-01 11:54) @project(Header)
+  ✔ Add the fonts for the headline @done(26-08-01 14:15) @project(Header)
+  ✔ Increased the size of the words such that they take up two lines @done(26-08-01 14:15) @project(Header)
