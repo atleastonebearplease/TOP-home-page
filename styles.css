@@ -32,6 +32,9 @@
     --margin-xxh: 10rem;
 
     --primary-color: #3F8EB0;
+
+    --font-color: rgb(20, 20, 20);
+    --font-color--light: rgb(90, 90, 90);
 }
 
 * {
@@ -43,12 +46,6 @@ header {
     display: grid;
     justify-content: center;
     margin: var(--margin-m) var(--space-fluid-m);
-}
-
-header svg {
-    width: 3rem;
-    height: 3rem;
-    fill: black;
 }
 
 .header-image-container {
@@ -86,6 +83,7 @@ header svg {
     font-size: clamp(3rem, 5vw + 1rem, 4rem);
     font-weight: 100;
     justify-self: center;
+    color: var(--font-color);
 }
 
 .section-text {
@@ -94,6 +92,22 @@ header svg {
     font-size: 1.5rem;
     max-width: 65ch;
     line-height: 1.45;
+    color: var(--font-color--light);
+}
+
+.main-socials {
+    display: grid; 
+    justify-content: center;
+    gap: var(--margin-m);
+    grid-template-columns: 3rem 3rem 3rem;
+    margin-bottom: var(--margin-xh);
+    margin-top: var(--margin-m);
+}
+
+.main-socials > svg {
+    width: 2rem;
+    height: 2rem;
+    fill: black;
 }
 
 main {
@@ -107,6 +121,7 @@ main {
     display: grid;
     grid-template-rows: 7fr 4fr;
     height: 32rem;
+    max-width: 24rem;
 }
 
 .project-card__image {
@@ -114,6 +129,13 @@ main {
     grid-column: 1/2;
     padding: 1rem;
     background-color: teal;
+    display: grid;
+    align-content: center;
+    text-align: center;
+}
+
+.project-card__image > h3 {
+    color: white;
 }
 
 .card-shadow {
@@ -139,6 +161,7 @@ main {
 .description__title-container > h2 {
     font-family: "Playfair", sans-serif;
     font-weight: 100;
+    color: var(--font-color);
 }
 
 .description__socials {
@@ -157,6 +180,7 @@ main {
 .description__text {
     margin-left: var(--margin-m);
     font-size: 1.125rem;
+    color: var(--font-color);
 }
 
 footer {
@@ -188,6 +212,16 @@ footer {
     margin-bottom: var(--margin-xl);
 }
 
+.footer__socials {
+    margin-top: var(--margin-xl);
+    margin-bottom: var(--margin-m);
+}
+
+.footer__socials > svg {
+    width: 2.5rem;
+    height: 2.5rem;
+}
+
 .vertical-space {
     margin-bottom: var(--margin-xl);
 }
@@ -198,4 +232,28 @@ footer {
     height: 70vh;
     object-fit: cover;
     object-position: top;
+}
+
+.teal {
+    background-color: teal;
+}
+
+.green {
+    background-color: rgb(146, 177, 105);
+}
+
+.blue {
+    background-color: rgb(84, 165, 219);
+}
+
+.pink {
+    background-color: salmon;
+}
+
+.purple {
+    background-color: rgb(158, 57, 158);
+}
+
+.orange {
+    background-color: rgb(255, 174, 24);
 }
