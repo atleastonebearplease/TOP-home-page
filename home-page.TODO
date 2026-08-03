@@ -4,17 +4,23 @@ Header:
         ☐ Use the picture tag to provide different sizes
         ☐ Add a shadow for the image
     ☐ Create social links
+        ☐ Add a div for the links
 Main:
     ☐ Main title "My Work"
     
     Project Cards:
         ☐ Make card div
-            ☐ Needs shadow after content comes together
+            ✔ Needs shadow after content comes together @done(26-08-03 11:49)
         ☐ Screenshot section
-            ☐ Placeholder title
+            ✔ Placeholder title @done(26-08-03 11:24)
         ☐ Project description section
             ☐ Project name + links
-            ☐ Description
+                ✔ Download social icons @done(26-08-03 13:21)
+                ✔ Add social icons @done(26-08-03 13:21)
+                ✔ Separate left to right @done(26-08-03 13:21)
+                ☐ Add more spacing to the left and top
+                ☐ Add spacing to the paragraph text
+            ✔ Description @done(26-08-03 11:25)
 Footer:
     ☐ Title: "Contact Me"
     ☐ Short description
