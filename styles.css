@@ -45,9 +45,36 @@
 /* h1 Header */
 
 header {
+    position: relative;
     display: grid;
     justify-content: center;
-    margin: var(--margin-m) var(--space-fluid-m);
+    padding: var(--margin-m) var(--space-fluid-m);
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0; /*pin to top, span full width */
+    height: 45%; 
+    background-color: var(--primary-color);
+    transform: skewY(-15deg);
+    transform-origin: top left;
+    box-shadow: 0 4px 8px hsla(0, 0%, 0%, 0.25);
+    z-index: -1;
+}
+
+@media(min-width: 42em) {
+    header::before {
+        transform: skewY(-15deg);
+        height: 50%;
+    }
+}
+
+@media(min-width: 70em) {
+    header::before {
+        transform: skewY(-10deg);
+        height: 55%;
+    }
 }
 
 .header-image-container {
@@ -183,7 +210,7 @@ main {
 }
 
 .card-shadow {
-    --shadow-color: hsla(0, 5%, 65%, 0.8);
+    --shadow-color: hsla(0, 0%, 0%, 0.1);
     box-shadow:
     1px 2px 2px var(--shadow-color),
     2px 4px 4px var(--shadow-color),
