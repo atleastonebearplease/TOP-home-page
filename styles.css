@@ -216,8 +216,14 @@ footer {
     background-color: var(--primary-color);
 }
 
+.footer-content-wrapper {
+    max-width: 79.4375rem;
+    display: grid;
+    margin-inline: auto;
+    justify-items: center;
+}
+
 .contact-info {
-    margin: 0 var(--space-fluid-m);
     padding-bottom: var(--margin-h);
     color: white;
 }
@@ -260,6 +266,26 @@ footer {
     height: 70vh;
     object-fit: cover;
     object-position: top;
+}
+
+@media(min-width: 42em) {
+    .footer-content-wrapper {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer__image {
+        height: 0;
+        min-height: 100%;
+        width: 100%;
+        max-width: none;
+        object-fit: contain;
+        object-position: right center;
+        padding: 1rem;
+    }
+}
+
+@media(min-width: 70em) {
+
 }
 
 /* h1 Utilities */

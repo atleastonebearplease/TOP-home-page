@@ -21,10 +21,11 @@ Making Responsive:
         ☐ Picture moves to right, contact info to left.
 
 Next:
-    ☐ Work on the grid size of two for the tablet mode
-    ☐ Grid size of three for PC mode
+    ✔ Work on the grid size of two for the tablet mode @done(26-08-04 09:56)
+    ✔ Grid size of three for PC mode @done(26-08-04 09:56)
     ☐ Get the screenshot to move to the right in the footer for PC + Tablet
     ☐ Get the "My Work" heading moved to the left of the grid
+    ☐ Fix the spacing between the section headers
 
 
 Archive:
