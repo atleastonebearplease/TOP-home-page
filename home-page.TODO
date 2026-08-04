@@ -2,33 +2,7 @@ Header:
     ☐ Header image
         ☐ Use some auto software to make smaller version of both images
         ☐ Use the picture tag to provide different sizes
-        ☐ Add a shadow for the image
-    ☐ Create social links
-        ☐ Add a div for the links
-Main:
-    ☐ Main title "My Work"
-    
-    Project Cards:
-        ☐ Make card div
-            ✔ Needs shadow after content comes together @done(26-08-03 11:49)
-        ☐ Screenshot section
-            ✔ Placeholder title @done(26-08-03 11:24)
-        ☐ Project description section
-            ☐ Project name + links
-                ✔ Download social icons @done(26-08-03 13:21)
-                ✔ Add social icons @done(26-08-03 13:21)
-                ✔ Separate left to right @done(26-08-03 13:21)
-                ☐ Add more spacing to the left and top
-                ☐ Add spacing to the paragraph text
-            ✔ Description @done(26-08-03 11:25)
-Footer:
-    ☐ Title: "Contact Me"
-    ☐ Short description
-    ☐ Address
-    ☐ Phone number
-    ☐ email
-    ☐ Large social icons group
-    ☐ Final picture
+
 
 Making Responsive:
     Header:
@@ -46,7 +20,37 @@ Making Responsive:
         We can group the contact info and the picture separately. Then, when we move up, make grids
         ☐ Picture moves to right, contact info to left.
 
+Next:
+    ☐ Work on the grid size of two for the tablet mode
+    ☐ Grid size of three for PC mode
+    ☐ Get the screenshot to move to the right in the footer for PC + Tablet
+    ☐ Get the "My Work" heading moved to the left of the grid
+
+
 Archive:
+  ✔ Title: "Contact Me" @done(26-08-03 15:08) @project(Footer)
+  ✔ Short description @done(26-08-03 15:08) @project(Footer)
+  ✔ Address @done(26-08-03 15:08) @project(Footer)
+  ✔ Phone number @done(26-08-03 15:08) @project(Footer)
+  ✔ email @done(26-08-03 15:08) @project(Footer)
+  ✔ Large social icons group @done(26-08-03 15:08) @project(Footer)
+  ✔ Final picture @done(26-08-03 15:08) @project(Footer)
+  ✔ Main title "My Work" @done(26-08-03 15:08) @project(Main)
+  ✔ Add a shadow for the image @done(26-08-03 13:36) @project(Header)
+  ✔ Make card div @done(26-08-03 15:08) @project(Main.Project Cards)
+  ✔ Needs shadow after content comes together @done(26-08-03 11:49) @project(Main.Project Cards)
+  ✔ Screenshot section @done(26-08-03 15:08) @project(Main.Project Cards)
+  ✔ Placeholder title @done(26-08-03 11:24) @project(Main.Project Cards)
+  ✔ Project description section @done(26-08-03 15:08) @project(Main.Project Cards)
+  ✔ Project name + links @done(26-08-03 15:08) @project(Main.Project Cards)
+  ✔ Download social icons @done(26-08-03 13:21) @project(Main.Project Cards)
+  ✔ Add social icons @done(26-08-03 13:21) @project(Main.Project Cards)
+  ✔ Separate left to right @done(26-08-03 13:21) @project(Main.Project Cards)
+  ✔ Add more spacing to the left and top @done(26-08-03 13:36) @project(Main.Project Cards)
+  ✔ Add spacing to the paragraph text @done(26-08-03 13:36) @project(Main.Project Cards)
+  ✔ Description @done(26-08-03 11:25) @project(Main.Project Cards)
+  ✔ Create social links @done(26-08-03 15:08) @project(Next)
+  ✔ Add a div for the links @done(26-08-03 15:08) @project(Next)
   ✔ The image can be a background image and the div can have text for the name @done(26-08-01 11:54) @project(Header)
   ✔ Add the fonts for the headline @done(26-08-01 14:15) @project(Header)
   ✔ Increased the size of the words such that they take up two lines @done(26-08-01 14:15) @project(Header)
