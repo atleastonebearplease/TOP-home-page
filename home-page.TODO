@@ -21,11 +21,13 @@ Making Responsive:
         ☐ Picture moves to right, contact info to left.
 
 Next:
+    ☐ Get the little blue wave thing going
     ✔ Work on the grid size of two for the tablet mode @done(26-08-04 09:56)
     ✔ Grid size of three for PC mode @done(26-08-04 09:56)
-    ☐ Get the screenshot to move to the right in the footer for PC + Tablet
-    ☐ Get the "My Work" heading moved to the left of the grid
-    ☐ Fix the spacing between the section headers
+    ✔ Get the screenshot to move to the right in the footer for PC + Tablet @done(26-08-04 13:52)
+    ✔ Get the "My Work" heading moved to the left of the grid in tablet @done(26-08-04 14:05)
+        ✔ Refactor the 'section headings' to pull out only what is shared between project headings and actual section headings @done(26-08-04 14:05)
+    ✔ Fix the spacing between the section headers @done(26-08-04 14:06)
 
 
 Archive:

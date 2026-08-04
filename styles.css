@@ -80,6 +80,14 @@ header {
     margin: 0 clamp(1rem, 4vw + 1rem, 3rem) clamp(0.5rem, 3vw + 1rem, 2rem) 0;
 }
 
+.header__heading {
+    font-family: "Playfair", sans-serif;
+    font-size: clamp(3rem, 5vw + 1rem, 4rem);
+    font-weight: 400;
+    justify-self: center;
+    color: var(--font-color);
+}
+
 /* h1 Sections */
 
 .section-heading {
@@ -88,6 +96,7 @@ header {
     font-weight: 400;
     justify-self: center;
     color: var(--font-color);
+    margin-bottom: var(--margin-l);
 }
 
 .section-text {
@@ -112,6 +121,13 @@ header {
     width: 2rem;
     height: 2rem;
     fill: black;
+}
+
+
+@media(min-width: 42em) {
+    .section-heading {
+        justify-self: start;
+    }
 }
 
 /* h1 Main styles */
@@ -162,6 +178,8 @@ main {
 .project-card__image > h3 {
     color: white;
     font-size: 3rem;
+    font-family: "Playfair", sans-serif;
+    font-weight: 400;
 }
 
 .card-shadow {
@@ -229,6 +247,11 @@ footer {
 }
 
 .footer__heading {
+    font-family: "Playfair", sans-serif;
+    font-size: clamp(3rem, 5vw + 1rem, 4rem);
+    font-weight: 400;
+    justify-self: center;
+
     color: white;
     margin-bottom: var(--margin-s);
     padding-top: var(--margin-l);
@@ -281,6 +304,10 @@ footer {
         object-fit: contain;
         object-position: right center;
         padding: 1rem;
+    }
+
+    .footer__heading {
+        justify-self: start;
     }
 }
 
