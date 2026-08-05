@@ -128,7 +128,7 @@ header::before {
 @media(width >= 37.5em) {
     header {
         --intro-inset: clamp(3rem, 9vw, 7rem);
-        --photo-rise: 7em;
+        --photo-rise: 5em;
         --photo-jut: 2.5rem;
     }
     
@@ -166,12 +166,14 @@ header::before {
 }
 
 @media(width >= 70rem) {
+   
     .intro__card {
         display: grid;
         grid-template-columns: minmax(0, 22rem) minmax(0, 1fr);
         align-items: center;
         background-color: transparent;
         padding: 0;
+        box-shadow: none;
     }
 
     .header-image-container {
@@ -185,6 +187,7 @@ header::before {
         background-color: white;
         padding: var(--space-fluid-m);
         margin-left: -2rem;
+        box-shadow: var(--card-shadow);
     }
 
     .header__heading {
